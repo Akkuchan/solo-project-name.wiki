@@ -1,3 +1,3 @@
 https://documenter.getpostman.com/view/21357135/VUqmuJmy
 
-![image](https://user-images.githubusercontent.com/102145207/185164130-9c71d346-bfc0-4a2b-9010-427d953a5846.png)
+![image](https://user-images.githubusercontent.com/102145207/185164508-110407d6-906c-49ad-b735-18f21c25a11b.png)
